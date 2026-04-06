@@ -1,0 +1,22 @@
+{
+  "users": ["Alice", "Bob", "Eve"],
+  "roles": ["Admin", "Employee"],
+  "resources": ["File1", "File2"],
+  "actions": ["Read", "Write"],
+  "user_roles": {
+    "Alice": ["Admin"],
+    "Bob": ["Employee"],
+    "Eve": []
+  },
+  "permissions": [
+    ["Admin", "Read", "File1"],
+    ["Admin", "Write", "File1"],
+    ["Employee", "Read", "File1"]
+  ],
+  "denies": [["Bob", "Write", "File1"]],
+  "requests": [
+    ["Alice", "Write", "File1"],
+    ["Bob", "Write", "File1"],
+    ["Eve", "Read", "File1"]
+  ]
+}
